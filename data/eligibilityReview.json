@@ -1,0 +1,1370 @@
+[
+  {
+    "index": 28,
+    "id": "ahst",
+    "name": "\"Advance / High Skill Training\" Component of the \"Development of Industries\" Scheme",
+    "eligibilityText": "The applicant should be between 18 and 35 years of age. The applicant should possess the educational qualification as prescribed by the Training Units/ Institutions. The applicant should be a native of the Union Territory of Puducherry (or) continuous resident of the area for the past three years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 30,
+    "id": "atihcdohs",
+    "name": "\"Advanced Training in Handicrafts\" Component of the \"Development of Handicrafts\" Scheme",
+    "eligibilityText": "The applicant should be between 18 and 35 years of age. The applicant should be a native of the Union Territory of Puducherry or a continuous resident for the past three years. The applicant should possess the education qualification as required by the Training Unit/Institution.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 41,
+    "id": "cecdcs",
+    "name": "\"Conducting of Exhibitions\" Component of the \"Development of Coir\" Scheme",
+    "eligibilityText": "Participants receive a daily allowance of ₹150 during the exhibition. Travel expenses, in 2nd sleeper class, are provided for the journey from production units to the exhibition venue and back. Actual transportation charges for transferring coir products from industrial units to the exhibition site are covered. Free stall space is allocated to participants during the exhibition.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 43,
+    "id": "ddtmcp",
+    "name": "\"Design Development Training For Master Crafts Persons\" Component of the \"Development of Handicrafts\" Scheme",
+    "eligibilityText": "The applicant should be a Craftsperson or Artisan. The applicant should be literate. The applicant should be from Puducherry. The applicant should be carrying out the activity in their respective crafts for at least three years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 48,
+    "id": "ecdhs",
+    "name": "\"Exhibition\" Component of the \"Development Of Handicrafts\" Scheme",
+    "eligibilityText": "The applicant should be a resident of the Union Territory of Puducherry. The scheme is open to all craftspersons with handicraft units.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 53,
+    "id": "ghs-pudu",
+    "name": "\"Grant To Handicrafts Societies\" Component of the \"Development of Handicrafts\" Scheme",
+    "eligibilityText": "The Handicrafts Society should be registered either as a Co-operative society or under the Societies Act. Members of the society should be artisans approved either by the State Government or Development Commissioner (Handicrafts). The Society should exclusively deal with handicraft products produced by artisans of the UT of Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 56,
+    "id": "gccsa-dc",
+    "name": "\"Grant to Coir Cluster/Societies/Agency\" Component of the \"Development of Coir\" Scheme",
+    "eligibilityText": "The applicant should be a cluster/society/agency. The applicant should be engaged in coir product activities. The members of the organization should be coir artisans. The applicant should be registered under the Co-operative Act or any other Societies Act.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 57,
+    "id": "gssa-ds",
+    "name": "\"Grant to Silk Societies/Agency\" Component of the \"Development of Silk\" Scheme",
+    "eligibilityText": "The applicant should be a Society/Agency. The Society/Agency should be registered under either the Co-operative Society Act or the Society Act. The members of the Society/Agency should be silk-weaving artisans. The Society/Agency should exclusively deal with silk products produced by artisans in Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 58,
+    "id": "gsrmp-dc",
+    "name": "\"Grant to Subsidy for Raw Materials Procurement\" Component of the \"Development of Coir\" Scheme",
+    "eligibilityText": "The applicant should possess a Coir Industry Unit in Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 85,
+    "id": "tihcdohs",
+    "name": "\"Training in Handicrafts\" Component of the \"Development Of Handicrafts\" Scheme",
+    "eligibilityText": "The applicant should be a native of the Union Territory of Puducherry or a continuous resident for the past three years. The applicant should be between 18 and 35 years of age.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 86,
+    "id": "ts-ds",
+    "name": "\"Training in Silk\" Component of the \"Development of Silk\" Scheme",
+    "eligibilityText": "The age of the applicant should be between 18 and 35 years. The applicant should be literate. The applicant should be a native of Puducherry or a continuous resident of Puducherry for three years. The applicant should not have already been trained before through this scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 88,
+    "id": "fasuseiahsri-mp",
+    "name": "'Financial Assistance for Setting Up of Sales Emporia by Industrial Associations, Handicrafts Societies and Recognized Institutions' under 'Marketing And Publicity'",
+    "eligibilityText": "The applicant should be an artisan/unit industrialist from Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 89,
+    "id": "giaiacinpsc",
+    "name": "'Grant-in-Aid to Industrial Association, CII, Industrial NGOs for Promotion of SME Clusters' under 'Marketing And Publicity'",
+    "eligibilityText": "The applicant should be an Industrial Association/ CII/ Industrial NGO.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 90,
+    "id": "opetfesime-mp",
+    "name": "'Organizing/ Participation in Exhibitions /Trade Fairs /Expo /Seminars /Investors Meets, etc' under 'Marketing And Publicity'",
+    "eligibilityText": "The applicant should be an artisan/unit industrialist from Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 91,
+    "id": "rsseehmsie-mp",
+    "name": "'Rent Subsidy for Sales Emporia Established by Handicrafts / Micro & Small Industries Emporium' under 'Marketing And Publicity'",
+    "eligibilityText": "The applicant should own a Sales Emporium/Showroom in Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 106,
+    "id": "arps",
+    "name": "AICTE - Research Promotion Scheme (RPS)",
+    "eligibilityText": "(a) AICTE approved Technical Institutions/University Departments with relevant PG programs. (b) Full-time regular faculty with research experience and publications. (c) The preliminary research facilities should be available in the institute. (d) One proposal from one PI (Principal Investigator) will be sanctioned at any point in time within the duration of the project. (e) The maximum number of proposals acceptable per institute (including those sanctioned earlier but not completed) shall be five and three from Govt. institute and Pvt. Institute respectively. However, the maximum number of proposals acceptable to be approved per institute shall be two for Govt. and Pvt. Institute both.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 121,
+    "id": "nift",
+    "name": "AICTE-National Initiative for Training of Technical Teachers (for Inductee Teachers) Scheme",
+    "eligibilityText": "All the teachers working in technical institutions/universities imparting technical education (as defined in Section 2(h) of AICTE Act 1987). Programmes should be recognised by AICTE.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 129,
+    "id": "ai-rtf",
+    "name": "ASEAN-India Research Training Fellowship",
+    "eligibilityText": "Indian nationals are not eligible for the Fellowship. Applicant must be holding the nationality of any of the ASEAN Member Countries. Applicant should possess at least a Master’s Degree in any Natural Sciences or an equivalent degree in Technology/Engineering/Medicine / allied disciplines. Applicant should be working/studying and/or affiliated with any national R&D or academic institution in his/her home ASEAN Member Country. The application should be endorsed by the Head of his/her institution confirming that if selected, he/ she will be sanctioned leave for the Fellowship period and will join his/ her duties back in the institution on completion of the Fellowship in India. The upper age limit for the applicant is 45 years as of the date of submission of the application. The applicant should be fluent in the English language. ASEAN applicants who have availed of any fellowship scheme of the Government of India during the last 3 years are not ELIGIBLE to apply. The proposed research work in India must be linked/ connected and add value to any of the ongoing research projects/schemes of the Indian host Institute. Note 01: It is strongly advised that the applicant, in his/ her interest, should make prior contact with an Indian institution, where work is in progress in his/her area of interest, or with a concerned scientist in India, and obtain consent that the applicant, if selected for the Fellowship, will be accepted to work in the institution on the proposed research project. A copy of such consent letter should be enclosed with the application. Note 02: In this connection, a suggestive list of Indian academic and R&D institutions has been enclosed with this Announcement to help the applicant, but the applicant is free to contact any other institution in India for his/her affiliation. Note 03: Securing prior consent from an Indian institution/scientist does not guarantee the selection of an applicant. All applications received shall be scrutinized scientifically by DST. DST shall make the final decision based on the quality of the research proposal submitted by the applicant, the applicant's academic merit, and available slots in the Fellowship scheme. Obligations of the AI-RTF fellows: The Fellows will observe the regulations and procedures stipulated below. If they fail to do so, the Fellowship shall be withdrawn. During their tenures, Fellows shall not, either in or outside the host institution, infringe in any way on the human rights of others, including racial or gender discrimination or other forms of abuse. Fellows shall stay in India continuously during the tenure of the fellowship and concentrate on their scientific work at the host institution. Fellows shall not engage in other work, either paid or unpaid, during their tenure. The Fellows shall follow the rules of the host institution and shall not undertake any acts of research misconduct, e.g., fabricating or falsifying research results and misuse of research funds. A Fellow shall submit a fellowship completion research report to the DST/FICCI and ASEAN Secretariat on completion of his/ her tenure. ( Format for AI-RTF completion report ) Transfer of any type of biological material during the tenure of availing the Fellowship is NOT permissible.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 227,
+    "id": "acbbhses",
+    "name": "Andaman & Nicobar Bed & Breakfast / Home Stay Establishment Scheme",
+    "eligibilityText": "The classification for Andaman & Nicobar Bed & Breakfast/Homestay establishments will be given only in those cases where the owner/promoter of the establishment, along with his/her family, is physically residing in the same establishment and letting out a minimum of one room and a maximum of six rooms (12 beds).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 245,
+    "id": "aillam",
+    "name": "Aravanaippu Illam",
+    "eligibilityText": "The applicant should be lacking basic needs and proper care in society. The applicant should be 20 years or above in age. The applicant should not be suffering from communicable disease.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 313,
+    "id": "ati",
+    "name": "Assistance to Training Institutions Scheme",
+    "eligibilityText": "Eligibility criteria for assistance to Training Institutions of the Ministry of MSME: Assistance may be provided under the scheme for the creation or strengthening/expansion of infrastructure, including the opening of new branches/centres to training institutions of the Ministry of MSME and for meeting the revenue deficit, if any, of the National Institute for Micro, Small and Medium Enterprises (NI-MSME). Eligibility criteria for assistance to State Level EDIs: Assistance may be provided under the scheme to existing State Level EDIs (Entrepreneurship Development Institutes) i.e. owned and controlled by a State Government/UT for creation or strengthening/expansion of their infrastructure. The financial assistance will be for the specific needs of each case for the construction of the building, purchase of training aids/equipment, office equipment, computers and for providing other support services e.g. libraries/databases, etc. The costs of land, construction of staff quarters, etc. would not qualify for the calculation of a grant from the Central Government. Financial assistance under the scheme will not be available, henceforth, for setting up of a new EDI. However, the proposals approved or committed earlier would be processed for financial assistance in accordance with the pre-revised guidelines. Eligibility criteria for assistance for Training Programmes: Assistance may be provided under the scheme to conduct training programmes in the areas of Skill Development to the following Training Institutions:- (a) NI-MSME, (b) NSIC, (c) KVIC, (d) Coir Board, (e) Tool Rooms/Technology Centres, and (f) MGIRI. The financial assistance under this scheme would be of a revenue nature. Central Government may prescribe such other conditions, as necessary, before sanction/release of assistance.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 343,
+    "id": "aopk",
+    "name": "Award of Puduvai Kalaimamani",
+    "eligibilityText": "The applicant should be an artist or author/writer. The applicant's age should be 30 years or above. The applicant should be performed in the field of literature, music, dance, drama, painting and sculpture, and folk arts. The author/writer should have published books of high repute in poetry, prose, and research articles in literature and grammar in their respective languages. The applicant should participate in literary and research. The applicant should not have been given any such award by other Government and Organisations like Universities etc. The applicant should be a native of Puducherry or residence in Puducherry continuously for a period of 5 years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 346,
+    "id": "ascrncaeaonima",
+    "name": "Award of Scholarship to the Children who are Recipients of National Child Award for Exceptional Achievements and Other National / International Merit Awards",
+    "eligibilityText": "The applicant should be domiciled in the Union Territory of Puducherry. The applicant should be a recipient of the National Child Award for Exceptional Achievements and Other National / International Merit Awards The applicant should study in an educational institution run by any State Government/ Central Government/ Private School recognized by the respective State/Central Government.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 350,
+    "id": "atmtrmr",
+    "name": "Awarding of Tamil Mamani, Telugu Ratna and Malayala Ratna",
+    "eligibilityText": "The applicant should be an author/writer. The applicant's age should be 60 years or above. The author/writer should have published books of high repute in poetry, prose, and research articles in literature and grammar in their respective languages. The applicant should participate in literary and research. The applicant should not have been given any such award by other Government and Organisations like Universities etc. The applicant should be a native of Puducherry or residence in Puducherry continuously for a period of 5 years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 441,
+    "id": "bydbta",
+    "name": "Bima Yojana - Direct Benefit to Artisan",
+    "eligibilityText": "The applicant should be a master craftsperson who has received Shilp Guru Awards, National Awards, Merit Certificates, or similar honours. The applicant should be aged 60 years or above (relaxation is available for artisans with disabilities). The applicant’s annual income should not exceed ₹1,00,000. The applicant should not be receiving similar financial assistance from other sources. The applicant should submit an income certificate and an affidavit annually, countersigned by a 1st Class Magistrate.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 454,
+    "id": "bawesmw-sw",
+    "name": "Book Allowance to the Wards of Ex-Servicemen/Widows (Sainik Welfare)",
+    "eligibilityText": "The applicant should be a Ward of an Unemployed ESM / Ward of the Widow of an ESM. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The Ward should be studying in a Government-recognized Institution. The scheme is applicable for upto two wards of the Unemployed ESM / Widow of an ESM.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 469,
+    "id": "bfa",
+    "name": "Buti Foundation Award",
+    "eligibilityText": "The applicant should be a Scientist/Engineer. The applicant’s age should be 45 years as of 1st January 2021 (born on or after 02.01.1976). The applicant should have conducted innovative and outstanding research in the field of Plasma Science & Technology in India.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 495,
+    "id": "otsdfpc",
+    "name": "Central Assistance For One Time Settlement Of Displaced Families From PoK And Chhamb Under Prime Minister's Development Package",
+    "eligibilityText": "The Claimant/Head of the Displaced Persons family or his/her successor or heir residing within the State should be part of the overall category of 36,384 families belonging to any of the following categories: \"Pakistan occupied Jammu & Kashmir 1947 Displaced Persons\", \"Chhamb 1965 and 1971 (camp/non-camp) Displaced Persons\". The family must possess the required documents that can prove aforesaid.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 597,
+    "id": "cdpnercc",
+    "name": "Coffee Development Programme in North Eastern Region: Consolidation of Coffee",
+    "eligibilityText": "1. The applicant must be a tribal grower. 2. The applicant's area is ineligible for subsidy if it received consolidation subsidy during the XII Plan period. 3. The applicant's land records must be in their name. 4. The applicant should provide land records or a certified possession certificate. 5. The applicant must procure seed material for gap filling or consolidation exclusively from the Coffee Board.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 598,
+    "id": "cdpnerec",
+    "name": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
+    "eligibilityText": "The applicant should be a tribal grower. The applicant's area should be suitable for coffee cultivation as per the opinion of the Coffee Board's officers. The applicant should procure the seed material from the Coffee Board only.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 599,
+    "id": "cdpnerqucdy",
+    "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Drying Yards",
+    "eligibilityText": "The applicant should be a tribal grower. The applicant should not have availed of the benefits during the XII plan.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 600,
+    "id": "cdpnerqucsbp",
+    "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers",
+    "eligibilityText": "The applicant should be a tribal grower. The applicant is eligible for only one unit.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 601,
+    "id": "cdpnerqucsecoc",
+    "name": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Support for Eco-Certification / Organic Certification",
+    "eligibilityText": "The applicants should be SHGs/collectives of tribal growers who obtain certification of their plantations for various sustainability and quality standards. The applicant can access support only for certification of estates as per Organic, Fair Trade, Rainforest Alliance, UTZ Certified, Bird friendly/Shade grown coffee standards, or any other certification programs equivalent to the above programs. The applicant claiming support for Eco/organic certification should have been certified as per the National Programme for Organic Production (NPOP) standards, even if they are certified as per various international standards like EU Regulation, NOP (National Organic Programme of USA), JAS (Japanese Agriculture Standards), etc. The applicant should obtain the Certificate only from the Certification Agencies accredited by the respective Certification Programmes during the MTF period.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 602,
+    "id": "cdpnersgn",
+    "name": "Coffee Development Programme in North Eastern Region: Support for Group Nurseries",
+    "eligibilityText": "The applicant should be Self-Help Groups (SHGs) or collectives of tribal growers. The applicant should have procured the seed material for the coffee nursery exclusively from the Coffee Board.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 603,
+    "id": "cdpnerwa",
+    "name": "Coffee Development Programme in North Eastern Region: Water Augmentation",
+    "eligibilityText": "The applicant must be a tribal grower. The applicant should not have received a subsidy for Water Augmentation during the XII plan period. The land records must be in the beneficiary's name. These records should be certified by the Village Authority/State Government/Competent Authority. Eligible Activities Installation of the water storage tank, open well, and irrigation equipment (sprinkler/drip) to enhance production, productivity, and quality. Location Specifications Water storage tank construction can be above or below ground level. Water augmentation structures must be on the estate or within its vicinity.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 608,
+    "id": "crs",
+    "name": "Collaborative Research Scheme (CRS)",
+    "eligibilityText": "The proposal should be submitted by a group of faculties, one is Principal Investigator (PI) from different TEQIP institutions and other are Co- Principal Investigators (Co-PIs) from TEQIP or Non TEQIP Institution. The group shall consist of atleast 3 faculty. One TEQIP-faculty should be from Host Institute who will be a Principal Investigator (PI). Along with Principal Investigator, there will be maximum four or minimum two Co-Principal Investigators (Co-PIs) from TEQIP or Non TEQIP Institution. One preferably a regular faculty of Host TEQIP institute to which the PI belongs shall be Co-PI-1. Such Co-PI-1 may or may not be working in same research area (though it is preferred) but should belong to the same Department to that of PI. Maximum Two proposal can be submitted by one PI(Principal Investigator) One proposal from one PI (Principal Investigator) only will be sanctioned at any point of time within the duration of project. Note: For institute collaboration, first priority should be given to collaborate with TEQIP mentor institute or NIT/ IIT /Central University of the same state or region and that is nearer to host institute and the faculty concerned shall be Co-PIs. The group may have as additional Co-PIs as necessary from any institution (TEQIP or Non-TEQIP institute from India or Abroad) and also from an industrials sectors.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 647,
+    "id": "doh",
+    "name": "DEVELOPMENT OF HANDICRAFTS",
+    "eligibilityText": "Residence -Should be the native of Puducherry Union Territory (or)Should be a continuous resident for the past three years. Proof: Birth Certificate / Education Certificate/Residence Certificate. Already trained candidates are not eligible to apply.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 683,
+    "id": "dg-sw",
+    "name": "Denture Grant (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should not be a member of the Ex-Servicemen Contributory Health Scheme (ECHS).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 694,
+    "id": "dsctassgcsccm",
+    "name": "Development Support for Coffee in Traditional Areas: Support to Small Growers' Collectives/ SHGs/ Cooperatives for Coffee Marketing",
+    "eligibilityText": "1. The applicant should belong to Small Growers' Collectives / Self Help Groups (SHGs) / Co-operatives in traditional coffee-growing states. 2. The applicant should engage in coffee marketing, in clean coffee (green bean) form only, in the name of Small Growers' collectives / SHGs / Co-operatives. This can be accomplished through: i) Utilizing recognized public auction platforms like the Indian Coffee Trade Association (ICTA). ii) Direct export by the organization. iii) Utilizing recognized Commodity Exchanges wherein physical delivery of coffee takes place. 3. The applicant who has availed subsidy under one activity/component is not eligible to avail subsidy for the same activity/component during the Mission for Integrated Development of Horticulture (MIDH) period unless new beneficiaries are covered.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 698,
+    "id": "doci",
+    "name": "Development of Choir Industries",
+    "eligibilityText": "Residence should be a native of Puducherry Union Territory (or) should be a continuous resident for the past three years. Already trained candidates are not eligible to apply.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 699,
+    "id": "doits",
+    "name": "Development of Industrie-Training Scheme",
+    "eligibilityText": "Residence should be the native of Puducherry Union Territory (or) should have a continuous residence of 3 years in the U.T. of Puducherry. Proof: Birth certificate/Education certificate/Residence certificate. Already trained candidates in various Govt. Schemes are not eligible to apply.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 781,
+    "id": "dfft-scheme",
+    "name": "Domestic Funding Of Foreign Training",
+    "eligibilityText": "All Indian Administrative Service (IAS) Officers / Group ‘A’ officers belonging to Central Secretariat Service (CSS), Central Secretariat Stenographer Service (CSSS), and State Civil Service (SCS). Indian Police Service (IPS), Indian Forest Service (IFoS), and Group ‘A’ Central Civil Service Officers during the tenure of deputation under the Central Staffing Scheme of DoPT.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 802,
+    "id": "ddskrgnrfm",
+    "name": "Dr. D.S. Kothari Research Grant For Newly Recruited Faculty Members",
+    "eligibilityText": "(i) Faculty members regularly appointed and working in the following institutions: a) Universities (including constituent and affiliated colleges/institutions) are included under Section 2(f) of the UGC Act, 1956, and have valid accreditation from NAAC. b) deemed-to-be-universities under Section 3 of the UGC Act 1956 and having valid accreditation from NAAC. c) Institutions fully funded by Central or State Governments and empowered to award Degrees. d) Institutions of National Importance. (ii) All newly appointed teachers at the level of Assistant Professor against permanent posts in the university shall be eligible to receive financial support under the scheme. (iii) The Assistant professor should possess a Ph.D. degree with a minimum of five (5) research papers to his / her credit, published in journals of international repute. (iv) The Assistant Professor should apply for the grant within a period of two years from the date of joining the post in the Department / University.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 882,
+    "id": "ef",
+    "name": "Emeritus Fellowship",
+    "eligibilityText": "Target Group Highly qualified and experienced, superannuated teachers of recognized universities/ colleges/institutions. Eligibility The eligibility will be based on the quality of research and published work contributed by the teacher in his/her service career. The awardee (superannuated) can work under this scheme with a well defined time bound action plan up to the age of 70 years or up to two years (non-extendable) of the award whichever is earlier. No extension under the scheme is admissible and hence the proposal should be well defined with a time bound action plan so that it is completed within the prescribed tenure.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 948,
+    "id": "fadbtac",
+    "name": "Financial Assistance For Development Of Buddhist/Tibetan Arts And Culture",
+    "eligibilityText": "The voluntary Institutions/Organizations and Societies should be registered as a Society under the Societies Registration Act (XXI of 1860) or similar Acts. Only those organizations which are mainly devoted to Buddhist/Tibetan studies and have been functioning at least for the last three years will qualify for applying for a grant. The organization should be of the regional or all-India character. Grants from this scheme will be given only to those organizations which are not in receipt of grants from any other source for similar purposes. Financial assistance may also be given for the construction of hostel buildings, classrooms, school buildings, and training centers. Note 01: The grants will be ad-hoc and of a non-recurring nature. Note 02: Organizations that are doing good work in the field and have resources for meeting matching funds will be given preference.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 952,
+    "id": "affdf",
+    "name": "Financial Assistance For Procuring Mobility Equipment To Disabled Ex-Servicemen (All Ranks)",
+    "eligibilityText": "The applicant should be an Ex-Serviceman. The applicant should be disabled after retirement from the service. The percentage of the disability should be 50% or more. The applicant should not be covered under a similar scheme of the Army/Navy/Air Force. The application of the applicant should be recommended by the respective Zila Sainik Board (ZSB). The applicant should be capable of personally utilizing the mobility equipment provided.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 967,
+    "id": "fagh",
+    "name": "Financial Assistance To Gad-Hanjis",
+    "eligibilityText": "The applicant should be a citizen of India. The applicant should be a Gad-Hanji (Fisherman) licensed by the Fisheries Department consecutively for the last 3 years. The annual income of the applicant should not exceed ₹ 3,600/-. The applicant should not have received assistance under this scheme during the last 2 years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1106,
+    "id": "fbpmp",
+    "name": "Free Bus Pass for Media Persons",
+    "eligibilityText": "The applicant should be a citizen of India. The applicant should be a native of the Union Territory of Puducherry by birth or by continuous residence for not less than five years. The applicant should have served for a minimum of three years as a media person in the Print/Electronic Media/News Agency in the Union Territory of Puducherry. The applicant should be employed as a media person in any Print/Electronic Media/News Agency during the application. The term \"Media person\" includes individuals serving as a full-time Editor / News Editor / Sub Editor / Reporter / Press Photographer / Videographer / Correspondent of Print / Electronic Media / News Agency within the Union Territory of Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1111,
+    "id": "fdbcsc",
+    "name": "Free Distribution of Blankets and Chappals to Senior Citizen",
+    "eligibilityText": "The applicant should be a Native/Resident of the Union Territory of Puducherry. The age of the applicant should be 60 years or above. The applicant should be a recipient of Old Age Pension.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1114,
+    "id": "fesmwpnie",
+    "name": "Free Education For Sports Medal Winners / Participants Of National/ International Events",
+    "eligibilityText": "(i) The Scholarship will be provided to the Medal winners of National games and participants in recognized international sporting events recognized by the World University Service, International Olympic Committee, and Olympic Committee of Asia (OCA) who have taken admitted to the Universities/Colleges/Institutions as indicated below: Universities/Institutions/Colleges included under sections 2(f) and 12(b) of the UGC Act, 1956. Deemed to be Universities under section 3 of the UGC Act, 1956 which are eligible to receive grants in aid from UGC. Universities/Institutions/Colleges funded by Central/ State Govt. Institutes of National Importance. (ii) In the subsequent years this scholarship shall depend on their subsequent sports performance.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1119,
+    "id": "fmcmp",
+    "name": "Free Medical Card for Media Persons",
+    "eligibilityText": "The applicant should be a citizen of India. The applicant should be a native of the Union Territory of Puducherry by birth or by continuous residence for not less than five years. The applicant should be a Press Correspondent.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1153,
+    "id": "fspip",
+    "name": "FutureSkills Prime Incentive Program",
+    "eligibilityText": "The applicant should be a citizen of India. The incentive program is open to all Indian citizens, regardless of their age, educational qualification, or income level. The incentive can be availed for all courses offered on the FutureSkills Prime platform, except for free courses. The incentive can be availed only once for each course. Eligibility Criteria based on the Course Categories DeepSkilling – Paid Pathway The Subscriber/beneficiary must successfully complete the course and assessment. Application for course incentive and assessment reimbursement must be made together. A Subscriber/beneficiary can only apply and avail of Government of India (GOI) incentives once for the same course and related assessment. DeepSkilling – Free Pathway The Subscriber/beneficiary has 180 days from the date of certification for the DeepSkilling Free Course to enrol in a paid course. The next course's fee should be greater than or equal to ₹1,000 (including applicable taxes). If the Subscriber/beneficiary fails to enrol within 180 days, ₹1,000 will be withdrawn from the Learner Ledger, and the incentive cannot be claimed for the current course and assessment. A Learner can apply and avail of the GOI incentive once for this category. Bridge Courses The Subscriber/beneficiary must successfully complete the course and assessment. Application for course incentive and assessment reimbursement must be made together. A Learner can apply and avail GOI incentives once for the same course and related assessment. Foundation Courses The Subscriber/beneficiary must successfully complete the course and assessment. Application for course incentive and assessment reimbursement must be made together. A Learner can apply and avail GOI incentives once for the same course and related assessment.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1219,
+    "id": "gssvhhi",
+    "name": "Government Special School for the Visually Handicapped and the Hearing Impaired",
+    "eligibilityText": "The applicant should be a child who has completed 5 years of age. The child must be visually impaired and hearing impaired.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1226,
+    "id": "gfaffeoadp",
+    "name": "Grant Of Financial Assistance For The Funeral Expenses Of Old Age/ Destitute Pensioner",
+    "eligibilityText": "Old Age and Destitute pensioners suffering from T.B./Cancer.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1250,
+    "id": "gimdap",
+    "name": "Grant of Incentive for Marriage Between Differently Abled Person",
+    "eligibilityText": "The applicant should be a Native/Resident of the Union Territory of Puducherry. The applicant should have an annual income not exceeding ₹75,000/- per annum. The bride should be above 18 years of age. The bridegroom should be above 21 years of age. The disability of the bride and the bridegroom should be 40% and above. The marriage should be the first marriage between the bride and the groom. The marriage should have been registered. The application should be submitted within 120 days after marriage.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1255,
+    "id": "gsdat",
+    "name": "Grant of Stipend to Differently Abled Trainees",
+    "eligibilityText": "The applicant should have undertaken a full-time vocational training course in any recognized vocational training centre, workshop, ITI, or any other institution sanctioned by the Central/State Government, local body, or voluntary organization. The applicant's age should be 5 years and above. The applicant should be differently abled.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1266,
+    "id": "gmwesnil-sw",
+    "name": "Grant to Meritorious Wards of ESM in Sports: National / International Level (Sainik Welfare)",
+    "eligibilityText": "The applicant should be a Ward of an ESM / Ward of the Widow of an Ex-Serviceman (ESM). The ESM / Ward of the Widow of an ESM should be registered with the Department of Sainik Welfare, Puducherry. The event should be organised by a body approved/recognized by the Government. The applicant should have achieved merit in a sport at the national/international level.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1274,
+    "id": "giango",
+    "name": "Grant-in-aid to Non-governmental Organisations",
+    "eligibilityText": "The NGO should have a sound financial position. The NGO should have facilities and resources for running the residential homes. The NGO should be non-sectarian offering services to its beneficiaries irrespective of religion, caste, colour or creed. The NGO should not be run for profit of any individual or a body of individuals. The NGO should be free from corrupt practices.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1276,
+    "id": "gbs",
+    "name": "Green Business Scheme",
+    "eligibilityText": "Safai Karamcharis, Scavengers, and their Dependents are eligible for the scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1282,
+    "id": "gidapge",
+    "name": "Group Insurance for Differently Abled Person Government Employees",
+    "eligibilityText": "The applicant should have a disability of 40% or above. The applicant should be a government servant.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1302,
+    "id": "hriday",
+    "name": "HRIDAY: Heritage City Development & Augmentation Yojana",
+    "eligibilityText": "There are no eligibility requirements to avail the benefits of this scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1308,
+    "id": "hoapssa",
+    "name": "Hari Om Ashram Prerit Senior Scientist Award",
+    "eligibilityText": "The nominee should be an Indian citizen. The nominee should be a scientist. The nominee's contributions must be in Science and Technology.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1323,
+    "id": "hss",
+    "name": "Hathkargha Samvardhan Sahayata",
+    "eligibilityText": "The applicant should be a resident of the state of Orissa. The applicant should be a Handloom Weaver. The applicant should have undergone training in weaving in the last 2 years under various government programmes, including Block Level Clusters. The applicant should be willing to contribute 10% of the total cost.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1327,
+    "id": "hag-sw",
+    "name": "Hearing Aid Grant (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should not be a member of the Ex-Servicemen Contributory Health Scheme (ECHS).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1336,
+    "id": "haps",
+    "name": "Hiv / Aids Pension Scheme",
+    "eligibilityText": "He/She must be a resident of UT of Puducherry. He/She should be a registrant in the ART Centre, IGMC&RI, Puducherry / Link ART Centre JIPMER in respect of Puducherry region, ART Centre, Nagapattinam in respect of Karaikal region, ART Centre, Calicut in respect of Mahe region, ART Centre, Kakinada in respect of Yanam region and taking regular treatment and any other ART/Link ART centres to be established in future in the UT of Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1365,
+    "id": "igstcif-pdif",
+    "name": "IGSTC Industrial Fellowship- Post Doctoral Industrial Fellowship",
+    "eligibilityText": "The applicant should be an Indian citizen. The maximum age limit of the applicant should be 35 years. Postdoctoral researchers/fresh PhDs who have been awarded their PhD degree in science/engineering within 3 years of the application deadline by any Indian institution/university are eligible to apply. Outstanding researchers not holding a permanent position or having a career break are eligible to apply. Those who have submitted their PhD thesis are also eligible to apply. The Fellowship is granted to work in any industrial research set up in Germany. Note 01: The applicant must define a detailed activity plan containing the objective, execution strategy, and expected outcome for the fellowship duration. Note 02: The Awardee will be hosted by the industry/industrial research organization for the duration of the Fellowship. Choice and acceptance from the industry/industrial research organization is the sole responsibility of the applicant. The applicant should ensure an endorsement/consent letter from the host industry/organization at the time of the application. Note 03: The applicant having institutional affiliation shall submit NOC from the Head of the institution at the time of application. Note 04: Applicants shall submit a recommendation letter from the mentor at the parent organization. Note 05: The applicant not having affiliation with an institution may submit 2 letters of reference. Note 06: The awardee will abide by the conduct, rules & regulations of the German host organization and the country. IGSTC will not be responsible for the violation of any Rules and regulations by the awardee. Note 07: IGSTC will disburse the grant to the Indian bank account of the awardee/parent institution in INR. Note 08: The awardee shall commence his/her visit within 3 months from the date of the result. Note 09: The awardee/host mentor must inform IGSTC through email/letter if the awardee discontinues the Fellowship before the completion of the tenure. Note 10: Within 4 weeks of completion of the Fellowship, the awardee must submit a detailed Fellowship completion report endorsed by the host mentor in the prescribed format along with representative photos to IGSTC. Note 11: The awardee must recognize and acknowledge IGSTC Industrial Fellowship in all online/print documents, communication, reports, publications, PhD thesis, etc. on work resulting from the Fellowship.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1378,
+    "id": "iasirfa-sw",
+    "name": "Immediate Assistance for Severe Injury in Road/Fire Accident (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should have suffered a severe injury in a Road/Fire Accident. The applicant should not be a member of the Ex-Servicemen Contributory Health Scheme (ECHS).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1390,
+    "id": "isecvcani",
+    "name": "Incentive Scheme For The Electricity Consumers Under Various Categories In Andaman & Nicobar Islands",
+    "eligibilityText": "The consumers those have installed Solar Water Heating System, Rooftop Solar & Ground Mounted Solar for their domestic requirements will be considered under Green Energy. The consumers whose energy meters are in running condition. The calculation of saving done by the consumer shall be on the basis of past three months average consumption. The consumers having electricity bill paid up to date will only be considered. Ownership of the meter should be in the name of the beneficiary who should be present at the time of evaluation, if called by the department. Only those consumers will be eligible whose minimum energy savings are more than 30%. The highest savings done by the consumers would be eligible for the prizes. In case the percentage saving is equal for more than one consumer, say Mr. A & Mr. B both are with 40% saving, then the winner will be selected by drawing of lots.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1417,
+    "id": "is",
+    "name": "Incubation Scheme",
+    "eligibilityText": "Institutions such as Technical Colleges, Universities, other Professional Colleges/Institutes, R&D Institutes, NGOs involved in incubation activities, MSME-DIs/ Technology Centres or any Institute/Organization of Central/State Government.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1419,
+    "id": "icwf",
+    "name": "Indian Community Welfare Fund",
+    "eligibilityText": "The applicant must be an Overseas Indian. The applicant must be in a distress situation (as defined under scheme benefits).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1441,
+    "id": "ignwps",
+    "name": "Indira Gandhi National Widow Pension Scheme",
+    "eligibilityText": "The eligibility criteria under Indira Gandhi National Widow Pension Scheme (IGNWPS) is:- The applicant must be a widow in the age group of 40-79 years. The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1442,
+    "id": "ignwpsjak",
+    "name": "Indira Gandhi National Widow Pension Scheme (Jammu and Kashmir)",
+    "eligibilityText": "The applicant should be a resident of Jammu and Kashmir. The applicant should be a widow. The widow's age should be 40 years or older. The widow should belong to a Below Poverty Line (BPL) family. The applicant should not be receiving pension benefits under any other social security scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1463,
+    "id": "iats",
+    "name": "Infrastructure and Technology Support",
+    "eligibilityText": "Eligible Local statutory bodies, Apex Cooperative Societies, and National level Apex Societies (registered under the Society Act/Trust Act, etc.)  Producer Company supported by O/O DC Handicrafts. Only implementing agencies with a minimum audited annual turnover of Rs. 1.5 Cr in the last three consecutive years will be eligible for implementation of infrastructure projects. However, this provision shall not be applied in the case of Central/State or state government agencies as an Implementing Agency (IA).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1469,
+    "id": "isdmtpp",
+    "name": "Institutional Support for Development and Marketing of Tribal Products/Produce",
+    "eligibilityText": "Support under the scheme will be made available to: Tribal Cooperative Marketing Development Federation (TRIFED), State Tribal Development Cooperative Corporations, State Forest Development Corporations (SDCs), Minor Forest produce (Trading and Development) Federations (MFPTDFs), Other institutions identified for product design, development, export processing, training of tribal producers, patenting and trademark, research, GI certification, and activities ancillary to the above.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1470,
+    "id": "ies",
+    "name": "Institutions of Eminence scheme",
+    "eligibilityText": "10 institutions chosen as Institutions of Eminence. Mix of technical, management/arts, and central universities. Top 50 in category on latest National Ranking Framework. OR top 500 in Times Higher Education, QS, or Shanghai Ranking.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1491,
+    "id": "isssoap",
+    "name": "Integrated Social Security Scheme: Old Age Pension",
+    "eligibilityText": "The applicant should be a permanent resident of the Union Territory of Ladakh. The applicant should belong to the Below Poverty Line (BPL) Category. The applicant’s age should be 60 years and above for males and 55 years and above for females. The applicant should have no means of subsistence from their own source of income or through financial support from family members or other sources.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1493,
+    "id": "isssppcp",
+    "name": "Integrated Social Security Scheme: Pension to Physically Challenged Persons",
+    "eligibilityText": "The applicant should be a permanent resident of the Union Territory of Ladakh. The applicant should be a physically challenged person with a disability of 40% or more (including Blind, Deaf, Dumb). The applicant should belong to the Below Poverty Line (BPL) category. The applicant's age should be between 18 and 79 years. The applicant should have no source of income.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1495,
+    "id": "ipr",
+    "name": "Intellectual Property Right Scheme Under MSME Innovative Scheme",
+    "eligibilityText": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises. Should have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1502,
+    "id": "isec",
+    "name": "Interest Subsidy Eligibility Certificate (isec) Scheme",
+    "eligibilityText": "The Khadi institutions have valid Khadi certificates and sanctioned Khadi programmes. The Institutions registered with the KVIC/State Khadi and Village Industries Boards (KVIBs) can avail of financing under the ISEC Scheme, the Scheme supports only the khadi and the polyvastra sector.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1513,
+    "id": "ics-cbfte",
+    "name": "International Cooperation Scheme- Capacity Building of First Time MSE Exporters",
+    "eligibilityText": "The Micro and Small Enterprises with valid Udyam Registration are eligible to apply under the scheme. To claim the benefits under the scheme, the applicant's Importer Exporter Code (IEC) must not be older than 3 years on the date of export shipment.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1597,
+    "id": "jpsma",
+    "name": "Jiyo Parsi Scheme – Medical Assistance",
+    "eligibilityText": "Only Parsi/Zoroastrian couples who are Indian residents are eligible to apply. The applicant should belong to a notified minority community, i.e., Parsi/Zoroastrian.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1605,
+    "id": "jrfshss",
+    "name": "Junior Research Fellowship In Sciences, Humanities, And Social Sciences",
+    "eligibilityText": "The candidates must have qualified NET-JRF or the UGC-CSIR Joint Test. The candidates must register for M.Phil/Ph.D. in a recognized University/Institution/College within two years from: The date of declaration of the result, or The date of issue of the award letter, or The date of joining the fellowship.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1617,
+    "id": "kps",
+    "name": "Kabir Puraskar Scheme",
+    "eligibilityText": "1. The Award (Kabir Puraskar) shall be awarded to an individual for his/her conspicuous acts of physical/moral courage displayed under circumstances of danger to the life of the rescuer in:‐ (a) saving the life and property of member(s) of another community during communal riots; or (b) Saving the life and property of member(s) of another caste during caste conflicts; or (c) Saving the life and property of member(s) of another ethnic group during ethnic clashes. 2. All Indian citizens of either sex in all walks of life (other than members of the Armed Forces, Police Forces and members of recognized fire services, Government servants, if the act performed by them falls in the sphere of their duty) shall be eligible for this Award.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1631,
+    "id": "kplp",
+    "name": "Kamban Pugazh Literary Prize",
+    "eligibilityText": "The applicant should be an author/writer. The applicant should be a native of Puducherry by virtue of birth or continuous residence of not less than five years. The applicant should publish the best novel, short story, drama, poetry and prose. First edition of the book should be published between 1st January and 31st December. The publication must be of creative literature of their own. The book should not be an abridged version of an imitation or translated version of another book or synopsis. The literary critics/ thesis research presented to university degrees or examinations are not eligible for award The author once awarded is not eligible to participate in the award for the next four consecutive years. The books sent for the prize should be those not awarded by other Government / Non-Government Organizations and Voluntary Literary Organizations.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1745,
+    "id": "mszcs",
+    "name": "MSME Sustainable (ZED) Certification Scheme",
+    "eligibilityText": "Should be a Micro, Small and Medium Enterprises (MSMEs) unit. Should be registered in Udyam portal.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1782,
+    "id": "mgioeca",
+    "name": "Maintenance Grant to Institutions and Organizations Engaged in Cultural Activities",
+    "eligibilityText": "A cultural organization should be engaged in cultural activities for a minimum period of two years. The institution's accounts should be duly audited and approved by a competent person or body, as per the rules outlined in the Memorandum of Association. A cultural organization should not be run for profit to any individual or a body of individuals. Institutions should have submitted utilization certificates for all previously received grants to be eligible for new grants.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1801,
+    "id": "mdas",
+    "name": "Marketing Development Assistance Scheme",
+    "eligibilityText": "The tourism service providers should be travel agents, inbound tour operators, tourist transport operators, classified hotels, classified bed & breakfast units, classified home stays, classified motels, guest houses & tented accommodation units, standalone restaurants, convention centers, and online aggregators, sales tours, participation in travel fairs/exhibitions and road shows (organized by Ministry of Tourism), online promotion of tourism destinations and products, tour packages in the overseas markets, including content creation/production of digital promotional brochures/leaflets etc. The tourism service providers should be approved by the Ministry of Tourism, Government of India, or the concerned State / Union Territory Tourism Department. The approved tourism service providers should show a minimum fee of ₹1.00 crore – ₹2.00 crore in any of the preceding two years i.e. 2018-19 or 2019-20, the number of tours may be limited to a maximum of two in one financial year. The approved tourism service providers should show a minimum fee of ₹2.00 crore and above in one of the preceding two years i.e. 2018-19 or 2019-20, the number of tours may be limited to a maximum of three in one financial year. Tourism departments of State Governments / UT Administrations are also eligible to avail benefits under the Scheme. However, the above eligibility conditions do not apply to them.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 1820,
+    "id": "matnpmvip-tn",
+    "name": "Marriage Assistance to Normal Persons Marrying Visually Impaired Persons",
+    "eligibilityText": "A normal person should marry a speech and visually impaired person. The age of the couple (both) should be above 18 years. Additional Eligibility: The normal person and visually impaired person individuals holding a degree or diploma are eligible to receive increased assistance.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2063,
+    "id": "mtyyd",
+    "name": "Mukhyamantri Tirth Yatra Yojana - Delhi",
+    "eligibilityText": "Eligibility The applicant/spouse must be a resident of the territorial jurisdiction of the NCT of Delhi. The applicant must have completed 60 years of age (As of 1st January of the year in which the Application for availing the Yojana is submitted). The applicant/spouse must NOT be employed with Central/State Government or Local/Autonomous bodies. The applicant/spouse must NOT have ever availed of the scheme in the past. The age of the attendant must be more than 21 years(In case opting for attendant).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2130,
+    "id": "naospasa-bac",
+    "name": "National Awards For Outstanding Services In The Field Of Prevention Of Alcoholism And Substance (Drug) Abuse: Best Awareness Campaign",
+    "eligibilityText": "For Award The awards are open to all Indian Institutions, Organizations and Individuals without any distinction or discrimination on grounds of religion, race, sex, caste or creed. It would be necessary that the nominee is recommended in writing by someone authorized to recommend the nominations. The Self-nominations for the Awards shall not be considered. No individual or organization who has been awarded should be considered for the National Award under this Scheme for the next three awards. Agencies/Persons Authorized to Nominate and recommend eligible institutions or individuals for the Awards Concerned Ministries or Departments of the Government of India and their autonomous institutions with the approval of the Minister-in-charge of the Ministry. State Governments or Union Territory Administrations with the approval of the concerned Chief Minister or Lt. Governors in Union Territory Administrations; Regional Resource and Training Centres working in the field of drug de-addiction within their own jurisdiction; Members of the National Consultative Committee on De-addiction and Rehabilitation (NCCDR); Renowned Apex Chambers like the Federation of Indian Chambers of Commerce and Industry, Confederation of Indian Industry, The Associated Chambers of Commerce and Industry of India, etc; Past Awardees. Organizations like University Grand Commission(UGC), All India Council for Technical Education(AICTE), Medical Council of India(MCI), Nehru Yuva Kendra Sangathan(NYKS), Universities, Central Board of Secondary Education(CBSE), National Council of Educational Research and Training(NCERT), Kendriya Vidyalaya Sangathan(KVS), Navodaya Vidyalaya Samiti(NVS), Council of Scientific and Industrial Research(CSIR), etc; and Collector of the District/District Magistrate in which the Institution or Individual is working. Commissioner of Commissionerate in which the Institution or Individual is working. NOTE: Only nominations or recommendations emanating from Authorised Agencies or persons, designated for the purpose, supported by adequate justification, shall be considered. For Nominations A. For an outstanding awareness campaign through consistent and comprehensive coverage of addiction-related issues on a sustained basis the institution or organization other than an educational institution that has made outstanding achievements is eligible for the award. B. An Organisation or institution, to be eligible, should have: been innovative in creating awareness programmes for the reduction of alcohol and drug abuse. evolved cost-effective campaign methods for alcohol and drug demand reduction reaching masses and results of which are visible in society. been consistently and comprehensively created visibility through media and other programmes on promoting alcohol and drug-free lifestyle. existing policy related to alcohol and drug issues for its employees with a view to keeping alcohol and drug-free workplace. created awareness or educated the public about the adverse impact of alcohol and drugs through the media to help change the mindset in society.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2132,
+    "id": "naospasa-bircarsadu",
+    "name": "National Awards For Outstanding Services In The Field Of Prevention Of Alcoholism And Substance (Drug) Abuse: Best Integrated Rehabilitation Centre For Addicts (IRCA) For Providing Rehabilitation Services To Alcoholics And Drug Users",
+    "eligibilityText": "For Award The awards are open to all Indian Institutions, Organizations and Individuals without any distinction or discrimination on grounds of religion, race, sex, caste or creed. It would be necessary that the nominee is recommended in writing by someone authorized to recommend the nominations. The Self-nominations for the Awards shall not be considered. No individual or organization who has been awarded should be considered for the National Award under this Scheme for the next three awards. Agencies/Persons Authorized to Nominate and recommend eligible institutions or individuals for the Awards Concerned Ministries or Departments of the Government of India and their autonomous institutions with the approval of the Minister-in-charge of the Ministry. State Governments or Union Territory Administrations with the approval of the concerned Chief Minister or Lt. Governors in Union Territory Administrations; Regional Resource and Training Centres working in the field of drug de-addiction within their own jurisdiction; Members of the National Consultative Committee on De-addiction and Rehabilitation (NCCDR); Renowned Apex Chambers like the Federation of Indian Chambers of Commerce and Industry, Confederation of Indian Industry, The Associated Chambers of Commerce and Industry of India, etc; Past Awardees. Organizations like University Grand Commission(UGC), All India Council for Technical Education(AICTE), Medical Council of India(MCI), Nehru Yuva Kendra Sangathan(NYKS), Universities, Central Board of Secondary Education(CBSE), National Council of Educational Research and Training(NCERT), Kendriya Vidyalaya Sangathan(KVS), Navodaya Vidyalaya Samiti(NVS), Council of Scientific and Industrial Research(CSIR), etc; and Collector of the District/District Magistrate in which the Institution or Individual is working. Commissioner of Commissionerate in which the Institution or Individual is working. NOTE: Only nominations or recommendations emanating from Authorised Agencies or persons, designated for the purpose, supported by adequate justification, shall be considered. For Nominations A. For a Non-Profit Institution such as a self-help group, Non-Governmental Organisation (NGO), trust or society, Community-based Organisation, etc. which has made an outstanding contribution to the Prevention of Alcoholism and Substance (Drug) Abuse is eligible for the award. B. An Institution, to be eligible, should have: been working in the field of prevention of Alcoholism and Substance (Drug) abuse for at least five years [preference shall be given to those institutions who are continuing in the field] been involved in creating awareness about the ill effects of alcohol and drugs among youth through its network on a regular basis been working with addicts with a view to addressing the stigma and discrimination faced by them been supporting the addicts and their families for treatment and rehabilitation of the addicts been providing treatment facilities for marginalized people in the centres being run by it provided opportunities for its employees to undergo training on issues related to alcohol and drug use as part of the induction programme; and been actively involved in networking with Non-Governmental Organisations and Community Based Organisations for facilitating the implementation of prevention programmes.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2133,
+    "id": "naospasa-bnpiocpasa",
+    "name": "National Awards For Outstanding Services In The Field Of Prevention Of Alcoholism And Substance (Drug) Abuse: Best Non-profit Institution With Outstanding Contributions To The Prevention Of Alcoholism And Substance (Drug) Abuse",
+    "eligibilityText": "For Award The awards are open to all Indian Institutions, Organizations and Individuals without any distinction or discrimination on grounds of religion, race, sex, caste or creed. It would be necessary that the nominee is recommended in writing by someone authorized to recommend the nominations. The Self-nominations for the Awards shall not be considered. No individual or organization who has been awarded should be considered for the National Award under this Scheme for the next three awards. Agencies/Persons Authorized to Nominate and recommend eligible institutions or individuals for the Awards Concerned Ministries or Departments of the Government of India and their autonomous institutions with the approval of the Minister-in-charge of the Ministry. State Governments or Union Territory Administrations with the approval of the concerned Chief Minister or Lt. Governors in Union Territory Administrations; Regional Resource and Training Centres working in the field of drug de-addiction within their own jurisdiction; Members of the National Consultative Committee on De-addiction and Rehabilitation (NCCDR); Renowned Apex Chambers like the Federation of Indian Chambers of Commerce and Industry, Confederation of Indian Industry, The Associated Chambers of Commerce and Industry of India, etc; Past Awardees. Organizations like University Grand Commission(UGC), All India Council for Technical Education(AICTE), Medical Council of India(MCI), Nehru Yuva Kendra Sangathan(NYKS), Universities, Central Board of Secondary Education(CBSE), National Council of Educational Research and Training(NCERT), Kendriya Vidyalaya Sangathan(KVS), Navodaya Vidyalaya Samiti(NVS), Council of Scientific and Industrial Research(CSIR), etc; and Collector of the District/District Magistrate in which the Institution or Individual is working. Commissioner of Commissionerate in which the Institution or Individual is working. NOTE: Only nominations or recommendations emanating from Authorised Agencies or persons, designated for the purpose, supported by adequate justification, shall be considered. For Nominations A. For an IRCA the institute shall have a record of outstanding work in providing rehabilitation services to alcoholics and drug users. B. An IRCA, to be eligible shall fulfil the following requirements namely: A minimum of five years experience in the field of prevention of Alcoholism as substance (drug) abuse; Delivered comprehensive treatment services for people with alcoholism and drug dependence which includes follow-up and providing opportunities for rehabilitation; Adapted new techniques or undertaken new strategies for improving existing services; Made outstanding achievements in the areas of counselling or treatment or rehabilitation; Developed a family therapy module or offered services to cater to the problems of families of addicts; Developed a module to deal with relapse and continues to provide continuous support towards whole-person recovery; Established or networked or provided a referral to vocational rehabilitation centres towards the rehabilitation of addicts and their families; Provided and continues to provide outreach services including conducting camps in villages and in small towns; Made and continues to make use of involvement of the community towards prevention of addiction, rehabilitation of treated addicts and dealing with issues related to stigma and discrimination; Outstanding ability towards documentation and periodical evaluation and making appropriate changes based on the feedback; Expertise and knowledge in creating databases related to details of patients along with follow-up and recovery status; and A proven record of credibility both in the delivery of services as well as in financial management uninterruptedly for the previous five years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2136,
+    "id": "naospasa-oai",
+    "name": "National Awards For Outstanding Services In The Field Of Prevention Of Alcoholism And Substance (Drug) Abuse: Outstanding Achievement By An Individual",
+    "eligibilityText": "For Award The awards are open to all Indian Institutions, Organizations and Individuals without any distinction or discrimination on grounds of religion, race, sex, caste or creed. It would be necessary that the nominee is recommended in writing by someone authorized to recommend the nominations. The Self-nominations for the Awards shall not be considered. No individual or organization who has been awarded should be considered for the National Award under this Scheme for the next three awards. Agencies/Persons Authorized to Nominate and recommend eligible institutions or individuals for the Awards Concerned Ministries or Departments of the Government of India and their autonomous institutions with the approval of the Minister-in-charge of the Ministry. State Governments or Union Territory Administrations with the approval of the concerned Chief Minister or Lt. Governors in Union Territory Administrations; Regional Resource and Training Centres working in the field of drug de-addiction within their own jurisdiction; Members of the National Consultative Committee on De-addiction and Rehabilitation (NCCDR); Renowned Apex Chambers like the Federation of Indian Chambers of Commerce and Industry, Confederation of Indian Industry, The Associated Chambers of Commerce and Industry of India, etc; Past Awardees. Organizations like University Grand Commission(UGC), All India Council for Technical Education(AICTE), Medical Council of India(MCI), Nehru Yuva Kendra Sangathan(NYKS), Universities, Central Board of Secondary Education(CBSE), National Council of Educational Research and Training(NCERT), Kendriya Vidyalaya Sangathan(KVS), Navodaya Vidyalaya Samiti(NVS), Council of Scientific and Industrial Research(CSIR), etc; and Collector of the District/District Magistrate in which the Institution or Individual is working. Commissioner of Commissionerate in which the Institution or Individual is working. NOTE: Only nominations or recommendations emanating from Authorised Agencies or persons, designated for the purpose, supported by adequate justification, shall be considered. For Nominations A. For an outstanding awareness campaign through consistent and comprehensive coverage of addiction-related issues on a sustained basis the institution or organization other than an educational institution that has made outstanding achievements is eligible for the award. B. An Organisation or institution, to be eligible, should have: been innovative in creating awareness programmes for the reduction of alcohol and drug abuse. evolved cost-effective campaign methods for alcohol and drug demand reduction reaching masses and results of which are visible in society. been consistently and comprehensively created visibility through media and other programmes on promoting alcohol and drug-free lifestyle. existing policy related to alcohol and drug issues for its employees with a view to keeping alcohol and drug-free workplace. created awareness or educated the public about the adverse impact of alcohol and drugs through the media to help change the mindset in society.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2146,
+    "id": "nfbsjak",
+    "name": "National Family Benefit Scheme (Jammu and Kashmir)",
+    "eligibilityText": "The applicant should be a resident of Jammu and Kashmir. The applicant should be a family member or dependent of the deceased person. The deceased should have been the primary breadwinner (the main earning member of the family). The family of the deceased must be living Below the Poverty Line (BPL). At the time of death, the deceased must have been between 18 and 59 years old. The application should be submitted within one year of the death of the primary breadwinner (husband, wife, or son).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2158,
+    "id": "nhdp-iandts-emporia",
+    "name": "National Handicrafts Development Programme: Infrastructure And Technology Support: EMPORIA",
+    "eligibilityText": "Central/ State Handloom and Handicrafts Development Corporations and any other eligible Govt. Corporations/ agencies promoted by State Government or local govt. Bodies etc. Eligible Non-Governmental Organizations, Registered SHGs, local statutory bodies, exporter bodies/ associations, Apex Cooperative Societies, and National level Apex Societies (registered under the society act/ trust act, etc.), and organizations like IICT, MHSC, HMCM, NIFT, and Export Promotion Councils. Producer companies registered under Section 8 of the Companies Act. and working for the promotion and development of Handicrafts & Handlooms. Any component can be implemented by the department as well.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2159,
+    "id": "nhdp-iandts-uh",
+    "name": "National Handicrafts Development Programme: Infrastructure And Technology Support: URBAN HAAT",
+    "eligibilityText": "Local statutory bodies, Apex cooperative Societies, and National level Apex Societies (registered under society act/ trust act, etc.). Producer Company supported by O/O DC Handicrafts. Only implementing agencies with a minimum audited annual turnover of Rs. 1.5 Cr in the last three consecutive years will be eligible for implementation of infrastructure projects. However, this provision shall not be applied in the case of Central/State Govt. agencies as an Implementing Agency (IA).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2160,
+    "id": "nhdp-randds",
+    "name": "National Handicrafts Development Programme: Research & Development Scheme",
+    "eligibilityText": "Grants-in-aid can be given to a public body or an institution having a distinct legal entity viz. Institutions or Organizations setup as Autonomous Organisations, under a specific statute or as a society registered under the Societies Registration Act, 1860, or Indian Trusts Act, 1882. Producer Companies and Section-8 Companies (Company Act, 2013). Non-Government Organizations. Educational and Other Institutions. Urban and Rural Local Self-government Institutions. Export Promotion Councils. Central Cottage Industries Emporium (CCIC). National Crafts Museum & Hastkala Academy, New Delhi. State/Central Govt. Agencies etc. The applicant should certify the following in the application form: No financial assistance has been received from any other source for the same purpose. The provision of the scheme has been fully understood and we take responsibility for the successful completion of the project within the sanctioned project duration. All infrastructure is available with the organization to conduct the programs as per the scheme. There is no duplication of efforts taking Place with existing schemes of the Ministries. No UC is pending in any scheme of the O/o DC (Handicrafts). The organization is registered with Public Finance Management System and will adhere to the Provisions/guidelines of the Department of Expenditure from time to time, in this regard.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2178,
+    "id": "nscs",
+    "name": "National Savings Certificates (VIII-Issue) Scheme",
+    "eligibilityText": "Any individual who is a resident of India can avail of the benefits under the scheme. On behalf of a minor or a person of unsound mind, the guardian can apply under the scheme. The minimum age of minors should be 10 years. Deposits: A minimum of ₹1000/- and any sum in multiples of ₹100/- may be deposited in an account. There shall be no maximum limit for deposits in an account or in accounts held by an account holder. An individual may open any number of accounts. Payment on Maturity: The deposit shall mature on completion of 5 years from the date of the deposit. The amount of maturity may be repaid to the account holder after submitting the specified form to the accounts office. The maturity value of an account opened with one thousand rupees shall be One thousand four hundred sixty-two rupees and fifty-four paisa and proportionate for deposits made with any other sum. In the calculation of maturity value, any amount in fraction of a rupee shall be rounded off to the nearest rupee and for this purpose, any amount of fifty paisa or more shall be treated as one rupee, and any amount less than fifty paisa shall be ignored. A certificate of annual accrual of interest shall be issued by the accounts office, on demand, to the account holder.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2185,
+    "id": "nssfp",
+    "name": "National Solar Science Fellowship Programme",
+    "eligibilityText": "The applicant should be Indian or of Indian origin. The programme is open to all Scientists working in the field of solar energy sciences, engineering, and technology including those currently employed in the Government of India/ State Government/Public Institutions and those who are not currently associated with any public institution but are working in the area and eager to pursue specific research that is beneficial to the Government of India. The applicant should possess a doctorate or equivalent in the field of solar sciences/solar engineering, with an outstanding track record and proven leadership qualities in the area of solar energy research with experience of at least ten years including the period spent while undertaking research work for Ph.D. M.Tech. or M.S degree holder with good published work and lab/industry experience will also be considered as a special case provided Fellowship Management Committee feels that the proposal submitted by such candidates is worth considering. The applicant should have an appropriate background in academics and experience in R&D in the area of solar energy and other related areas that are directly or indirectly involved in solar sciences, engineering, and technology. There will be no age bar for the Programme. Note 01: The Fellowship Management Committee will have the right to suitably amend the eligibility criteria. Note 02: A comprehensive proposal should be submitted by all the candidates for the National Solar Science Fellowship for the consideration of the Fellowship Management Committee.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2190,
+    "id": "nwa",
+    "name": "National Water Awards",
+    "eligibilityText": "Following Applicants are eligible to apply State Governments. District Administrations. Village Panchayats. Urban Local Bodies. Schools. Colleges. Institutions (other than schools/colleges). Industries. Civil Society Organizations. Water User Associations. Individuals.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2203,
+    "id": "nclp",
+    "name": "Nehru Child Literature Prize",
+    "eligibilityText": "The applicant should be a writer/author/ joint author. The applicant should be a native of Puducherry by virtue of birth or continuous residence of not less than five years. The applicant should submit texts that must be printed and published as first edition by 31st December from the first day of the specified year. A one-time awardee is ineligible to apply for the subsequent four years. The applicant should not submit an abridgment, adaptation, translation, or paraphrase of another text for the competition. Essay and thesis submitted for a university degree or examination are not eligible for this award. The texts written for the syllabus will not be accepted for the prize competition. The Children's literature should be published in Tamil not exceeding 120 pages. Foundation lectures, other lectures, serials in journals Published, etc. will not be accepted. The applicant should include categories such as novels, short stories, poems, plays, travelogues, collections of essays, etc. written for children's literature.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2211,
+    "id": "nikshay",
+    "name": "Nikshay Poshan Yojana",
+    "eligibilityText": "All patients with tuberculosis (TB) who are notified to the government on or after April 1, 2018, including those who are already being treated for TB, are eligible for financial incentives. To be eligible for the incentives, patients must be registered or notified on the NIKSHAY portal.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2212,
+    "id": "npy",
+    "name": "Nikshay Poshan Yojana (Nutritional Support To TB Patients)",
+    "eligibilityText": "The applicant must be a Tuberculosis (TB) Patient. The applicant must be registered / notified on the NIKSHAY Portal.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2257,
+    "id": "otci-citabtct",
+    "name": "One Time Cash Incentive towards Completing ITI, Typewriting, Accountancy, Bookkeeping, Tailoring, Computer Training (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of the ESM/Dependent of the Widow of the ESM. The applicant should be registered with the Department of Sainik Welfare, Puducherry. If the ESM is the applicant, he/she should have become unemployed within three years of discharge from service. The applicant should have obtained prior permission from the Department of Sainik Welfare, Puducherry. The course/program should be one of the following: ITI, Typewriting, Accountancy, Bookkeeping, Tailoring, Computer Training. The course/program should be done from a Government-recognized School/Institution.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2258,
+    "id": "otcild-sw",
+    "name": "One Time Cash Incentive towards Learning Driving (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-Serviceman . The Ex-Serviceman should be registered with the Department of Sainik Welfare, Puducherry. The applicant should be unemployed. The applicant should have obtained prior permission from the Department of Sainik Welfare, Puducherry, to take up the course. The applicant should apply within three years of discharge from service. The applicant should take the driving course from a Government-recognized School/Institution.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2276,
+    "id": "pm-svanidhi",
+    "name": "PM Street Vendor’s AtmaNirbhar Nidhi (PM SVANidhi)",
+    "eligibilityText": "Street vendors in possession of Certificate of Vending / Identity Card issued by Urban Local Bodies (ULBs). The vendors, who have been identified in the survey but have not been issued Certificate of Vending / Identity Card. Street Vendors left out of the ULB-led identification survey or who have started vending after completion of the survey and have been issued a Letter of Recommendation (LoR) to that effect by the ULB / Town Vending Committee (TVC). The vendors of surrounding development/ peri-urban/rural areas vending in the geographical limits of the ULBs, who have been issued a Letter of Recommendation (LoR) to that effect by the ULB / TVC.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2277,
+    "id": "pmv",
+    "name": "PM Vishwakarma",
+    "eligibilityText": "The applicant should be an artisan or craftsperson working with hands and tools. The applicant should be engaged in an unorganized sector on a self-employment basis. The applicant should be engaged in one of the 18 family-based traditional trades mentioned in the scheme. On the date of registration for the scheme, the minimum age of the applicant should be 18 years. The applicant should be engaged in the concerned trade on the date of registration. The applicant should not have availed loans under similar credit-based schemes of the Central Government or State Government for self-employment/ business development, e.g. PMEGP, PM SVANidhi, Mudra, in the past 5 years. The registration and benefits under the Scheme shall be restricted to one member of the family.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2282,
+    "id": "prlvishwas",
+    "name": "PRL's Vikram Sarabhai Postdoctoral Fellowship (VISHWAS)",
+    "eligibilityText": "The applicant should be an Indian national. PhD should have been awarded within the last four years (from the application deadline). The applicant's age should be 35 years or below on the last date of application. The applicant should have a first-class academic record throughout their academic career. The applicant should submit a strong research proposal aligned with PRL’s research areas.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2360,
+    "id": "prashad",
+    "name": "Pilgrimage Rejuvenation and Spiritual Augmentation Drive (PRASHAD)",
+    "eligibilityText": "There are no eligibility requirements to avail the benefits of this scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2419,
+    "id": "pmjdy",
+    "name": "Pradhan Mantri Jan Dhan Yojana",
+    "eligibilityText": "The applicant should be an Indian National. If minors above ten years apply, they will require support from their legal guardians for administering their PMJDY account.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2430,
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "eligibilityText": "Individual bank account holders of participating banks aged between 18 years (completed) and 70 years (age nearer birthday) who give their consent to join / enable auto-debit, will be enrolled into the scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2442,
+    "id": "pahal-dbtl",
+    "name": "Pratyaksh Hanstantrit Labh / Direct Benefits Transfer For LPG",
+    "eligibilityText": "The applicant must be an LPG user. The combined taxable income of the applicant and their spouse should not exceed ₹10,00,000 in the previous financial year, as per the Income Tax Act, 1961.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2490,
+    "id": "plisaaci",
+    "name": "Production Linked Incentive Scheme For Automobile And Auto Component Industry",
+    "eligibilityText": "The applicant company or its Group company(ies) will need to meet the following common criteria to qualify and receive benefits under the Scheme: Basic Eligibility Criteria: 1. For a company or its Group company(ies) with an existing presence in India or globally in the Automotive vehicle and components manufacturing business: E ligibility Criteria Auto OEM Auto-Component Global group* Revenue (from automotive and/or auto component manufacturing) Minimum ₹ 10,000 crore Minimum ₹ 500 crore Investment Global Investment of Company or its Group* Company(ies) in fixed assets (gross block) of ₹ 3,000 crores. Global Investment of Company or its Group* Company(ies) in fixed assets (gross block) of ₹150 crores. *Group Company(ies) shall mean two or more enterprises which, directly or indirectly, are in a position to: Exercise twenty-six percent or more of voting rights in the other enterprise; Or Appoint more than fifty percent of members of the Board of Directors in the other enterprise (As defined in the FDI Policy Circular of 2020). 2. For new non-automotive investor companies or its Group company(ies) that may want to participate in this scheme: Eligibility Criteria New Non-Automotive investor company or its Group company(ies) (who are currently not in the automobile or auto component manufacturing business) Global net worth ₹ 1000 crore based on audited financial statements for the year ending March 31, 2021. Committed investment in India over five year period As per Minimum New Domestic Investment Conditions mentioned below. 3. Minimum New Domestic Investment Conditions: Cumulative New Domestic Investment Condition of Performance (₹.Crore) Cumulative new domestic investment to be achieved Champion OEM (Except 2W & 3W) Champion OEM 2W & 3W Component Champion New Non-Automotive Investor (OEM) company or its Group company(ies) New Non-Automotive investor (Component) company or its Group company(ies) Upto or before March 31, 2023 300 150 40 300 80 Upto or before March 31, 2024 800 400 100 800 200 Upto or before March 31, 2025 1400 700 175 1400 350 Upto or before March 31, 2026 1750 875 220 1750 440 Upto or before March 31, 2027 2000 1000 250 2000 500 Note 01: An applicant company or its Group company(ies) must satisfy the entire eligibility criteria to be eligible under the scheme. Note 02: Non-Automotive companies or its Group company(ies) can qualify for this scheme provided they present a clear business plan to invest in India and generate revenues from Advanced Automotive Technology vehicles or Advanced Automotive Technology components manufacturing. Note 03: The applicant's new Non-Automotive Investor company or its Group company(ies) will be eligible to claim incentive subject to meeting the cumulative minimum new domestic investment to be achieved for a particular year. The applicant will also have to meet the % Year-on-Year growth criteria from the minimum threshold fixed from the first year. Note 04: An applicant new Non-Automotive Investor company or its Group company(ies) must satisfy the entire eligibility criteria. Note 05: New investments should be made from the same legal entity as the one applying for the incentive. Note 06: The approved Company is required to meet the cumulative investment condition for each year. Note 07: In the event, any approved company meets the investment condition a few years before the end of the scheme; it will be eligible for incentives throughout the tenure of the scheme subject to meeting other conditions of the scheme. Note 08: In case the approved company fails to meet the cumulative domestic investment condition in any given year, it will not receive any incentive for that year even if the threshold for Determined sales value is achieved. However, it will still be eligible to receive the benefits under the scheme in the following years if it meets the cumulative domestic investment condition defined for that year. Note 09: Preference will be given to eligible companies or its Group company(ies) committing to front-load their investment during the scheme period. The proposed investment commitment will be evaluated by calculating the Net Present Value (NPV) of the investment using the bank rate as the discounting factor.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2527,
+    "id": "rmewf-penury",
+    "name": "RMEWF-Financial Assistance For Ex-Servicemen In Penury",
+    "eligibilityText": "The eligibility criteria for availing financial assistance under this scheme are as follows:- Must be a non-pensioner ESM or his widow. Should be of rank Havildar/equivalent from the Navy/AF and below. The ESM/widow should be 65 years of age on 01 Apr of the Financial Year in which applying. After demise of ESM who was already availing the Penury Grant, his widow is eligible for Penury grant irrespective of her age at the time of the death of ESM. Therefore, in such cases, the condition of Widow to have attained the age of 65 years in not applicable",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2528,
+    "id": "rmewf",
+    "name": "RMEWF-Financial Assistance For Medical Treatment Of Ex-Servicemen",
+    "eligibilityText": "The following criteria must be fulfilled:- Applicant must be a non-pensioner ESM or his widow. Should be of rank Havildar/equivalent and below. Should be recommended by respective Zila Sainik Board (ZSB). Expenditure must be incurred at recognized government hospitals at rates approved under CGHS/ ECHS.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2529,
+    "id": "rmewf-vocational-training",
+    "name": "RMEWF-Financial Assistance For Vocational Training Of Widows Of Ex-Servicemen",
+    "eligibilityText": "The following criteria must be fulfilled:- Applicant must be widow of an ESM of rank up to Havildar/equiv. Should have successfully completed said training. Should be recommended by respective Zila Sainik Board (ZSB).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2530,
+    "id": "rmewf-disabled-child",
+    "name": "RMEWF-Financial Assistance To 100% Disabled Child Of Ex-Servicemen",
+    "eligibilityText": "The following criteria must be fulfilled:- Child must be a legitimate offspring of ESM/Widow. ESM should be of the rank of JCO/equivalent of the Navy/Air Force and below. The child should be 100% disabled. Should not be in receipt of any disability benefit from any official agency. Should be recommended by respective Zila Sainik Board (ZSB).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2551,
+    "id": "rf",
+    "name": "Ramanujan Fellowship",
+    "eligibilityText": "The fellowship is open to brilliant Indian scientists and engineers from all over the world who are below the age of 40 years, who want to return to India from abroad. The applicant should possess a higher degree or equivalent, such as a Ph.D. in Science/Engineering, Master in Engineering or Technology/MD in Medicine, etc., and have adequate professional experience. These Fellowships are very selective and only those who have a proven/outstanding track record as evident from their research publications and recognitions would be eligible. In case a fellow is offered a permanent position, he/she will be ineligible for the fellowship. This fellowship is meant for working in new areas and laboratories in order to expand their research capabilities, other than the one, where the candidate has obtained his/her doctorate degree. Nominations from the Ph.D. guides of the candidate and nominations from the same institute where they opted for their Ph.D, will not be considered. The age of the candidate should not be more than 40 years. The candidate should be working abroad at the time of his nomination for the fellowship. The Fellowship is only for those scientists who are not holding any permanent/tenure track/contractual position in any Indian Institute/University. Note: In case the selected fellow gets any position such as permanent, tenure track, or contractual position, he/she, will become ineligible for receiving fellowship including a research grant and overhead under the fellowship, and has to relinquish the Ramanujan fellowship in total.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2557,
+    "id": "rvp",
+    "name": "Rashtriya Vigyan Puraskar",
+    "eligibilityText": "All scientists, technologists and innovators working in any field of science in government or private organizations who have contributed or done pathbreaking research, technology led innovation or discovery in any fields of science or development of innovative technologies/ significant societal impact shall be eligible for the award. Scientists, technologists and innovators of Indian origin abroad with exceptional contributions benefitting the Indian communities or society at large shall also be eligible. The Rashtriya Vigyan Puraskar shall be given in the following 13 domains: Physics. Chemistry. Biological Sciences. Mathematics & Computer Science. Earth Science. Medicine. Engineering Sciences. Agricultural Science. Environmental Science. Technology & innovation. Atomic Energy. Space Science and Technology. Others.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2558,
+    "id": "hmcpf",
+    "name": "Rastriya Arogya Nidhi - Health Minister’s Cancer Patient Fund",
+    "eligibilityText": "Eligibility for Health Minister’s Cancer Patient Fund (HMCPF) within RAN : The fund will provide financial assistance to patients, living below poverty line who is suffering from Cancer. Assistance is admissible for treatment in 27 Regional Cancer Centre(s) (RCC) only. Central Govt./State Govt. /PSU employees are not eligible for financial assistance from HMCPF. Grant from HMCPF would not be used where treatment /facilities for cancer treatment are available free of cost",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2559,
+    "id": "rmas",
+    "name": "Raw Material Assistance Scheme",
+    "eligibilityText": "Any Manufacturing/Service MSME having a Udyam Registration Certificate can apply for assistance under the Scheme. Note: No trading activity is allowed under the scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2583,
+    "id": "rtfwesw-sw",
+    "name": "Reimbursement of Tuition Fees to the Wards of Ex-Servicemen/Widows (Sainik Welfare)",
+    "eligibilityText": "The applicant should be a Ward of an Unemployed ESM / Ward of the Widow of an ESM. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The Ward should be studying in a Government-recognized Institution. The scheme is applicable for upto two wards of the Unemployed ESM / Widow of an ESM.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2588,
+    "id": "rdnccff-sw",
+    "name": "Relief During Natural Calamities Such as Cyclone, Flood or Fire (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman/Dependent of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should have suffered from natural calamities such as cyclone, flood or fire.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2589,
+    "id": "rraslrrc",
+    "name": "Relief and Rehabilitation Assistance to Sri Lankan Refugees in the Refugee Camps",
+    "eligibilityText": "The applicant should be a citizen of Sri Lanka. The applicant should be a victim of the upsurge of ethnic violence in Sri Lanka.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2617,
+    "id": "serbrss",
+    "name": "SERB Research Scientist Scheme",
+    "eligibilityText": "The scheme is open only to INSPIRE Faculty and Ramanujan Fellows. The applicant should have completed or nearing completion of the tenure of INSPIRE Faculty of DST or Ramanujan Fellowship of SERB. The upper age limit for INSPIRE Faculty/Ramanujan Fellows is 40 years at the time of submission of application. SRS can be availed only once by a candidate in his/her career. Note 01: The SRS Scheme will be made effective only after the completion of the tenure of the respective INSPIRE Faculty/Ramanujan Fellowship. Note 02: The SRS scheme can be availed only once by a candidate in his/her career. Note 03: The SRS is tenable only in India and can be implemented in any of the recognized academic institutions, national laboratories and other recognized R & D institutions. The host institution should provide necessary administrative and infrastructural support. Note 04: The Faculty/Fellow can either implement the SRS Scheme from the present host institution or opt to choose a different host institution that is suitable to the objectives of the proposed research work. Note 05: The SRSs will not be allowed to work at the same Department/institution where the candidates have earned their PhD/M.S./M.D degree. Note 06: The SRS is purely a temporary and contractual assignment, and is tenable for a period of 2 years, extendable to one more year, subject to performance evaluation. Under any circumstances, the support is not extendable beyond three years.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2618,
+    "id": "serb-star",
+    "name": "SERB Science and Technology Award for Research",
+    "eligibilityText": "The nominee should have completed an individual-centric SERB project in the previous three financial years with an \"Excellent\" grade. Only the Principal Investigator of such projects and not the Co-Principal Investigators shall be eligible. The applicant must hold a regular academic/research position in a recognized academic institution or national laboratories or any other recognized R&D institution. The age of the nominee should be within 40 to 50 years as of December 31 of the year in which the call is made. Principal Investigators who have an ongoing fellowship/honorarium such as the JC Bose Fellowship, Shanti Swarup Bhatnagar Prize, Swarnajayanti Fellowship, etc. are not eligible. Individuals who are nominated for SERB STAR but are unsuccessful can be re-nominated for consideration in the following year subject to fulfilling other eligibility criteria. Note: The term \"Regular\" refers to: i. Those who are appointed by the institutions against the 'sanctioned' post. Such positions are regularized/confirmed after the probation period is over. ii. Those who are appointed in tenure posts but are likely to be renewed after the end of the tenure.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2625,
+    "id": "pmsy",
+    "name": "SVAMITVA Yojana (Survey of Villages and Mapping with Improvised Technology in Village Areas)",
+    "eligibilityText": "The applicant should have a property in rural inhabited (Abadi) area.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2642,
+    "id": "srmp",
+    "name": "Sales Rebate under 'Marketing And Publicity'",
+    "eligibilityText": "The applicant should be a Sales Emporia/Showroom. The applicant should have its units in Puducherry. The applicant should be recognized by the UT of Puducherry for the sale of handicrafts, and products of micro and small enterprises.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2725,
+    "id": "sfalp",
+    "name": "Scheme for Assistance to Logistic Park",
+    "eligibilityText": "Industries Association / any enterprise registered under the Societies Act, Partnership Act, Trust Act, Companies Act or Special Purpose Vehicle (SPV) constituted for setting up of Logistics Park shall be eligible to develop a Logistic Park under this scheme. The institution must intend to develop a logistic park as per the approved guidelines of the State Level Empowered Committee (SLEC). The institution should possess 100% ownership of the land required for the project. Projects under execution before obtaining registration will not qualify for assistance. Assistance is only available for infrastructure-related Fixed Capital Investment (excluding land cost and vehicles). Projects should be completed within 3 years from the date of approval, with a possible 1-year extension under exceptional circumstances.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2768,
+    "id": "sgfaarsaaowdfrs",
+    "name": "Scheme for Grant of Financial Assistance for Administering Road Safety Advocacy and Awards for the Outstanding Work Done in the Field of Road Safety",
+    "eligibilityText": "The Applicant Agency shall be an NGO/Trust under the Indian Trusts Act/Cooperative Society under the Societies Registration Act/Firm registered under the Companies Act, 1956/2013 or an Academic Institution accredited/affiliated to or recognized as a University or Deemed University by UGC Act. In case, the Applicant Agency is an NGO, then the Applicant Agency shall be registered on the DARPAN Platform- NITI Aayog and shall provide a Unique ID while submitting the proposal. The Applicant Agency shall comply with the following conditions: In case the Applicant Agency is NGO/Voluntary organization, the Applicant Agency shall provide documentary evidence (such as a Work Order/Letter of Award/Contract) of undertaking a road safety programme or any other similar activity of an advocacy nature (for grants-in-aid for programme). The Applicant Agency shall undertake assignment individually or associate with another Applicant Agency to form a JV (Joint Venture), the maximum number of members in the JV shall not exceed two (2). In the case of JV, the members shall appoint a Lead Member and the members agree to the terms and conditions jointly and severally. Only projects involving road safety activities or involving advocacy/ awareness on any social cause will be considered for arriving at the eligible maximum financial assistance. The Applicant Agency should have experience in completing at least one (1) road safety or advocacy/awareness-related program in the last three (3) years as of the date of submission of the proposal. The Applicant Agency should not have been blacklisted or debarred by any State/ Central Government Entities from receiving any funds.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2784,
+    "id": "spfapldcmputp",
+    "name": "Scheme for Providing Financial Assistance for the Purchase of Laptop or Desktop Computer to the Media Persons of the Union Territory of Puducherry",
+    "eligibilityText": "1. The applicant should be a citizen of India. 2. The applicant should be a native of the Union Territory of Puducherry by birth or by continuous residence for not less than ten years. 3. The applicant should have served for five years in ANY ONE of the following positions: A full-time Editor/Reporter/Sub-Editor/Press Photographer/Correspondent of a Newspaper/Periodical duly registered with the Registrar of Newspapers of India, New Delhi. Reporter/Photographer of News Agencies in Puducherry with headquarters outside the Union territory of Puducherry. Reporter/Videographer in the employ of electronic media, namely Satellite Channels.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2820,
+    "id": "sfapmrj",
+    "name": "Scheme of Financial Assistance for Publication of Manuscripts/Research Journals",
+    "eligibilityText": "The applicant's proposed book or journal for publication must pertain to one or more cultural subjects such as language, literature, philosophy, religion, history, music, dance, drama, and other fine arts. The applicant should be using language Tamil/Malayalam/Telugu/English/French. The applicant's work should be a thesis, dissertation, or original research based on personal study and critical analysis, provided it is not intended for obtaining any degree. Fictional works are not eligible for financial assistance under this scheme.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2855,
+    "id": "hpmfd",
+    "name": "Schemes Of HP Minorities Finance & Development Corporation",
+    "eligibilityText": "Individuals belonging to minority communities (Sikhs, Muslims, Christians, Buddhists, Jains and Parsis) in the age group of 18 years to 55 years whose annual income is Rs.98,000/- (rural areas) and Rs.1,20,000/- (urban areas) be less than.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2884,
+    "id": "sre-randr",
+    "name": "Security Related Expenditure (Relief and Rehabilitation)",
+    "eligibilityText": "The beneficiary should be Kashmir or Jammu Migrant.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2901,
+    "id": "sby",
+    "name": "Seva Bhoj Yojna",
+    "eligibilityText": "A Public Trust or society or body corporate or organization, or institution covered under the provisions of section 10 (23BBA) of the Income Tax Act, 1961 (as amended from time to time) or registered under the provisions of section 12AA of the Income Tax Act, 1961, for charitable/religious purposes, or a company formed and registered under the provisions of section 8 of the Companies Act, 2013 or section 25 of the Companies Act, 1956, as the case may be, for charitable/ religious purposes or a Public Trust registered as such for charitable/religious purposes under any Law for the time being in force, or a society registered under the Societies Registration Act, 1860, for charitable/religious purposes. The applicant Public Trust or society or body corporate, or organization or institution, as the case may be, must be involved in charitable/religious activities by way of free and philanthropic distribution of food/prasad/langar (Community Kitchen)/ bhandara free of cost and without discrimination through the modus of public, charitable/religious trusts or endowments including maths, Temples, Gurdwaras, Wakfs, Churches, Synagogues, Agiaries or other places of public religious worship. The institutions/organizations should have been in existence for the preceding three years before applying for assistance. Only those institutions would be eligible for financial assistance which has been distributing free food, Langar, and Prasad to the public for at least the past three years on the day of application. For this purpose, entities shall furnish a self-certificate. Financial assistance under the scheme shall be given only to those institutions which are not in receipt of any financial assistance from the Central/State Government for the purpose of distributing free food. The institutions shall serve free food to at least 5000 people in a calendar month.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2907,
+    "id": "swsvy",
+    "name": "Shahari Waqf Sampatti Vikas Yojana",
+    "eligibilityText": "All Waqf Boards (WBs) and registered Waqf institutions, which are in full possession of property to be developed and in the opinion of Central Waqf Council (CWC) are not insolvent or otherwise suitable, shall be eligible for interest free loan. Loans under this scheme will be provided for the development of Waqf properties located in urban areas. Interest-free loan assistance or grants-in-aid, in the public interest, will be provided to WBs and Waqf institutions for specific development projects or non-commercial purposes approved by the CWC. Note 1: Under this scheme, loan assistance will be provided for projects involving the construction or reconstruction of economically viable buildings or projects on Waqf lands. The augmented income generated from these developments will be utilized by WBs and Waqf institutions to strengthen their financial position and expand the scope of their welfare and charitable activities. The whole purpose is intended to contribute to overall progress and development of the society. Note 2: Urban Area means a property situated in any area, which is comprised within the jurisdiction of a Municipality (whether known as Municipality, Municipal Corporation, Notified Area Committee, Town Area Committee, Town Committee or by any other name) Cantonment Board and include any area within such distance not being more than 8 kilometers from the local limits of any Municipality or Cantonment Board as the Central/State Government may, having regard to the extent or scope for urbanization of that area and other relevant consideration, specify in this behalf by notification in the Official Gazette.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 2998,
+    "id": "sg-sw",
+    "name": "Spectacle Grant (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should not be a member of the Ex-Servicemen Contributory Health Scheme (ECHS).",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3083,
+    "id": "sa-affdf",
+    "name": "Subsistence Allowance (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-Serviceman or the Widow of an Ex-Serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3107,
+    "id": "icdpsva-srgu",
+    "name": "Support for Value Addition - Support to R&G units",
+    "eligibilityText": "The applicants should be individual units, Partnership firms, self-help groups (SHG)/ Growers’ collectives interested in establishing coffee roasting units. The Scheme is applicable only for the establishment of new R&G units. The applicant’s unit must hold a valid business license from the respective statutory authorities. Components Eligible for Subsidy For New R&G Units: The roasting, grinding, and packaging machinery in any of the following combinations are eligible for subsidy - a) Roasting machine, grinding machine, and packaging machine. b) Roasting machine and packaging machine. c) Grinding machine and Packaging machine The Subsidy scheme is not applicable for similar machinery or for more than one (Roasting, Grinding and Packaging) machinery of each type/ kind. Priority Applications are considered on a first-come, first-served basis, provided they are complete and subject to fund availability.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3108,
+    "id": "crss",
+    "name": "Supporting Community Radio Movement in India",
+    "eligibilityText": "An organisation desirous of operating a Community Radio Station (CRS) must be able to satisfy and adhere to the following principles: It should be explicitly constituted as a ‘non-profit’ organisation and should have a proven record of at least three years of service to the local community; The CRS to be operated by it should be designed to serve a specific well defined local community; It should have an ownership and management structure that is reflective of the community that the CRS seeks to serve; Programmes for broadcast should be relevant to the educational, developmental, social and cultural needs of the community; It must be a Legal Entity i.e. it should be registered (under the registration of Societies Act or any other such act relevant to the purpose); NGOs, registered societies and Public Charitable Trusts shall be registered on NITI Aayog's NGO Darpan portal and the applicant shall provide its Unique ID along with the application.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3114,
+    "id": "sbm-u",
+    "name": "Swachh Bharat Mission – Urban 2.0",
+    "eligibilityText": "Any household that does not have access to an individual household toilet ( 80% of urban households engaging in open defecation ) or has an insanitary toilet.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3159,
+    "id": "tnnaa",
+    "name": "Tenzing Norgay National Adventure Award",
+    "eligibilityText": "CATEGORIES 1. Awards can be given in four categories namely, Land Adventure, Water (Sea) Adventure, Air Adventure, and Life Time Achievement for adventure activities on Land, Sea, and Air. 2. Ordinarily not more than one Award will be made in each category. 3. The Ministry may increase the number of awards in a particular year for specific reasons recorded in writing and with the approval of the Minister of Youth Affairs and Sports. ELIGIBILITY A person should have excellent performance and outstanding qualities of leadership, a sense of adventure discipline, and continuous achievement in one particular field of adventure viz. Land, Air, or Water (Sea). The award may be given posthumously if such an occasion arises.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3168,
+    "id": "thrgrr-sw",
+    "name": "Thatched House Repair Grant for Re-thatching & Repairs (Sainik Welfare)",
+    "eligibilityText": "The applicant should be an Ex-serviceman /Widow of an Ex-serviceman/Dependent of an Ex-serviceman. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The applicant should be receiving Subsistence Allowance. The applicant should be living in a thatched house.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3172,
+    "id": "anidas",
+    "name": "The Andaman & Nicobar Islands Disability Allowance Scheme",
+    "eligibilityText": "Persons who are permanent residents of the Union Territory of Andaman and Nicobar Islands or have resided in the Union Territory of Andaman and Nicobar Islands for more than 10 years at the time of making the application. A person of age 01 month or more and having 40% & above disability is eligible under the scheme. There is no income ceiling to avail this allowance. The applicant is neither in receipt of any other financial assistance/allowances nor employed anywhere. Cancellation of Assistance: The sanctioning authority i.e. Director (Social Welfare) shall have the right cancel to the sanction of assistance at any stage if it is found that it was sanctioned on a mistaken ground or false information tendered or the conditions under which the assistance was granted no longer exist. The assistance shall be stopped if the beneficiary gets employment.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3174,
+    "id": "aniwps",
+    "name": "The Andaman & Nicobar Islands Widow Pension Scheme",
+    "eligibilityText": "The applicant should be a permanent resident of the Union Territory of Andaman and Nicobar Islands or have resided in the Union Territory of Andaman and Nicobar Islands for more than 10 years at the time of making the application. The applicant should be a poor widow. The household income of the applicant does not exceed ₹4000/- per month. The applicant should not be availing of any other financial assistance or grant from the government or any other source. The applicant shall cease to receive the assistance if she gets remarried or becomes financially independent afterward, which may be divulged by due enquiry or through records.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3192,
+    "id": "ta",
+    "name": "Tholkappiar Award",
+    "eligibilityText": "The applicant should be a writer/author. The applicant should be born in Puducherry or a resident of Puducherry for five years or have continuous residence before the date of application in the jurisdiction to exist. The applicant should submit research books not less than 150 pages. The applicant should submit texts that must have been printed and published as a first edition by December 31 of the specified year. Essays and dissertations submitted for university degrees or examinations are not eligible. A one-time awardee is ineligible to apply for the subsequent four years. The texts submitted for competition should not be an abridgment, adaptation, translation, or paraphrase of another text. Novels, short stories, poetry, drama, travelogues, and collections of essays are not eligible for the Tholkappiar Award. The thesis editor should be in Tamil language only. The thesis submitted for the Tholkappiar Award should be published in the calendar year preceding the year of the award. It should not have been published in the previous year.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3248,
+    "id": "uawesmw-sw",
+    "name": "Uniform Allowance to the Wards of Ex-Servicemen/Widows (Sainik Welfare)",
+    "eligibilityText": "The applicant should be a Ward of an Unemployed ESM / Ward of the Widow of an ESM. The applicant should be registered with the Department of Sainik Welfare, Puducherry. The Ward should be studying in a Government-recognized Institution. The scheme is applicable for upto two wards of the Unemployed ESM / Widow of an ESM.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3251,
+    "id": "oaspsl",
+    "name": "Union Territory of Lakshadweep Pension Scheme for Old Age",
+    "eligibilityText": "The applicant should be a permanent resident of the Union Territory of Lakshadweep. The applicant should be above 60 years of age. The applicant’s monthly income should not exceed ₹1,500/- (₹18,000 per annum). The applicant should not have any source of income. The applicant should not be a beneficiary of any other similar pension scheme provided by the government. Note: Priority is given to applicants who do not have financial support from family members.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3253,
+    "id": "wspsl",
+    "name": "Union Territory of Lakshadweep Pension Scheme for Widows",
+    "eligibilityText": "The applicant should be a permanent resident of the Union Territory of Lakshadweep. The applicant should be a widow. The applicant should not have remarried. The applicant should have only nominal income, not exceeding ₹1,500/- per month (₹18,000/- per annum). The applicant should not be a beneficiary of any other similar pension scheme provided by the government.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3269,
+    "id": "vky",
+    "name": "Vanbandhu Kalyan Yojana",
+    "eligibilityText": "Beneficiary must be from Tribal Category. Must belong to BPL group.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3389,
+    "id": "etftcacotdocs",
+    "name": "“Exposure Tour for the Coir Artisans” Component of the \"Development of Coir\" Scheme",
+    "eligibilityText": "The applicant should be a Coir Artisan.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  },
+  {
+    "index": 3390,
+    "id": "fc-giapswb",
+    "name": "“Family Counseling\" under Grant-in-Aid to Pondicherry State Social Welfare Board",
+    "eligibilityText": "The applicant should be a Native/Resident of the Union Territory of Puducherry.",
+    "warnings": [
+      "No structured eligibility criteria could be confidently extracted."
+    ]
+  }
+]

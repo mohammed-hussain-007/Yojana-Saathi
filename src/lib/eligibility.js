@@ -15,10 +15,10 @@ export function checkEligibility(profile, scheme)
   if (!criteria) 
     {
     return {
-      eligible: true,
+      eligible: false,
       matchedCriteria: [],
       failedCriteria: [],
-      reasons: [],
+      reasons: ["Structured eligibility criteria are not available for this scheme."],
     };
     }
 
@@ -118,11 +118,11 @@ export function checkEligibility(profile, scheme)
   checkArrayCriteria(profile.residenceType,criteria.residenceType,"Residence type",matchedCriteria,failedCriteria,reasons);
 
   // Disability status
-  if (criteria.disablityStatus !== null &&criteria.disablityStatus !== undefined) {
-    if (profile.disablityStatus === null ||profile.disablityStatus === undefined) {
+  if (criteria.disabilityStatus !== null &&criteria.disabilityStatus !== undefined) {
+    if (profile.disabilityStatus === null ||profile.disabilityStatus === undefined) {
       failedCriteria.push("Disability status");
       reasons.push("Disability status is missing from your profile.");
-    } else if (normalizeBoolean(profile.disablityStatus) ===normalizeBoolean(criteria.disablityStatus)
+    } else if (normalizeBoolean(profile.disabilityStatus) ===normalizeBoolean(criteria.disabilityStatus)
     ) {
       matchedCriteria.push("Disability status");
     } else {
@@ -222,5 +222,66 @@ export function checkAllSchemes(profile,schemes) {
       failedCriteria:result.failedCriteria,
     };
   });
+}
+
+
+export function getEligibleSchemes(profile, schemes) {
+  if (!profile || !Array.isArray(schemes)) {
+    return [];
+  }
+
+  return schemes
+    .filter((scheme) => scheme.status === "active")
+    .map((scheme) => {
+      const result = checkEligibility(profile, scheme);
+
+      return {
+        ...scheme,
+
+        eligible: result.eligible,
+
+        reasons: result.reasons,
+
+        matchedCriteria:
+          result.matchedCriteria,
+
+        failedCriteria:
+          result.failedCriteria,
+      };
+    })
+    .filter((scheme) => scheme.eligible === true);
+}
+
+
+export function getSchemeEligibilityResults(
+  profile,
+  schemes
+) {
+  if (!profile || !Array.isArray(schemes)) {
+    return [];
+  }
+
+  return schemes
+    .filter((scheme) => scheme.status === "active")
+    .map((scheme) => {
+      const result = checkEligibility(
+        profile,
+        scheme
+      );
+
+      return {
+        ...scheme,
+
+        eligible: result.eligible,
+
+        reasons: result.reasons,
+
+        matchedCriteria:
+          result.matchedCriteria,
+
+        failedCriteria:
+          result.failedCriteria,
+      };
+    });
 }
 

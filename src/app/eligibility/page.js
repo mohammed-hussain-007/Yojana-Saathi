@@ -4,8 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import AuthGuard from "@/components/AuthGuard";
 import { useAuth } from "@/context/AuthContext";
-import { getActiveSchemes } from "@/lib/schemes";
-import { checkAllSchemes } from "@/lib/eligibility";
 import { isProfileComplete } from "@/lib/profile";
 import { updateSavedSchemes } from "@/lib/auth";
 import SchemeCard from "@/components/SchemeCard";
@@ -40,41 +38,88 @@ export default function EligibilityPage() {
   const [category, setCategory] = useState("");
   const [sortBy, setSortBy] = useState("relevant");
 
-  useEffect(() => {
-    async function loadEligibility() {
-      const eligibilityProfile = profile?.profile;
+useEffect(() => {
+  let cancelled = false;
 
-      if (!eligibilityProfile) {
+  async function loadEligibility() {
+    const eligibilityProfile = profile?.profile;
+
+    if (!eligibilityProfile) {
+      if (!cancelled) {
         setLoading(false);
         setError("Your profile information could not be found.");
-        return;
       }
+      return;
+    }
 
-      if (!isProfileComplete(eligibilityProfile)) {
+    if (!isProfileComplete(eligibilityProfile)) {
+      if (!cancelled) {
         setLoading(false);
-        setError("Please complete your citizen profile before checking eligibility.");
-        return;
+        setError(
+          "Please complete your citizen profile before checking eligibility."
+        );
+      }
+      return;
+    }
+
+    try {
+      setLoading(true);
+      setError("");
+
+      const response = await fetch("/api/schemes", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          profile: eligibilityProfile,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok || !data.success) {
+        throw new Error(
+          data.error || "Unable to calculate scheme eligibility."
+        );
       }
 
-      try {
-        setLoading(true);
-        setError("");
+      if (!cancelled) {
+        setResults(
+          Array.isArray(data.results)
+            ? data.results
+            : []
+        );
+      }
+    } catch (err) {
+      console.error("Error evaluating eligibility:", err);
 
-        const schemes = await getActiveSchemes();
-        const eligibilityResults = checkAllSchemes(eligibilityProfile, schemes);
-        setResults(eligibilityResults);
-      } catch (err) {
-        console.error("Error evaluating eligibility:", err);
-        setError("Unable to calculate scheme eligibility. Please try again.");
-      } finally {
+      if (!cancelled) {
+        setError(
+          err.message ||
+            "Unable to calculate scheme eligibility. Please try again."
+        );
+      }
+    } finally {
+      if (!cancelled) {
         setLoading(false);
       }
     }
+  }
 
-    if (profile) {
-      loadEligibility();
-    }
-  }, [profile]);
+  loadEligibility();
+
+  return () => {
+    cancelled = true;
+  };
+}, [
+  profile?.profile?.gender,
+  profile?.profile?.state,
+  profile?.profile?.district,
+  profile?.profile?.annualIncome,
+  profile?.profile?.category,
+  profile?.profile?.occupation,
+]);
 
   const departments = [
     ...new Set(results.map((scheme) => scheme.department).filter(Boolean)),
