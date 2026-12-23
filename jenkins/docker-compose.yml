@@ -1,0 +1,15 @@
+services:
+  jenkins:
+    build: .
+    image: yojana-jenkins:latest
+    container_name: jenkins
+    user: root                     # needed to use Docker Desktop's socket
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"      # Jenkins web page, reachable from this laptop only
+    volumes:
+      - jenkins_home:/var/jenkins_home              # jobs, credentials, history survive restarts
+      - /var/run/docker.sock:/var/run/docker.sock   # lets Jenkins run docker build/push
+
+volumes:
+  jenkins_home:

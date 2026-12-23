@@ -1,0 +1,15 @@
+private: 
+  - port: 22
+    source: 192.168.56.0/24
+    description: SSH from the laptop and Jenkins
+  - port: 3000
+    source: 192.168.56.0/24
+    description: Yojana Saathi app, laptop only
+
+public:  
+  - port: 22
+    source: my-ip
+    description: SSH from the laptop and Jenkins
+  - port: 80
+    source: 0.0.0.0/0
+    description: Yojana Saathi website, open to everyone
